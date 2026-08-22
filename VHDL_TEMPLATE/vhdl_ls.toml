@@ -1,0 +1,29 @@
+# ============================================================
+# Configuração do VHDL Language Server
+# ============================================================
+
+# Versão do padrão VHDL utilizada no projeto
+standard = "2008"
+
+
+# ============================================================
+# Bibliotecas
+# ============================================================
+
+[libraries]
+
+# Biblioteca padrão do projeto.
+# Todos os arquivos VHDL do projeto devem ser listados abaixo em conjunto.
+# EXEMPLO:
+#   standard = "2008"
+#   [libraries]
+#   defaultlib.files = [
+#       "divisor_clock.vhd",
+#       "tb_divisor.vhd",
+#   ]
+#
+
+defaultlib.files = [
+    ".vhd",
+    ".vhd",
+]

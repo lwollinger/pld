@@ -1,7 +1,0 @@
-standard = "2008"
-
-[libraries]
-defaultlib.files = [
-    "divisor_clock.vhd",
-    "tb_divisor.vhd",
-]

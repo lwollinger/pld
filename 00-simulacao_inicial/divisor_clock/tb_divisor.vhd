@@ -6,28 +6,35 @@
 -- Description : Exemplo de estimulus para testbenchs
 -------------------------------------------------------------------
 
--- bibliotecas e clásulas
+-- bibliotecas 
 library ieee;
 use ieee.std_logic_1164.all;
 -------------------------------------
 entity testbench_div is
 end entity testbench_div;
-------------------------------
+-------------------------------------
 
 architecture stimulus of testbench_div is
 
-    -- declaração de sinais
+    -- declara��o de sinais
     signal clk_tb : std_logic;
     signal ena_tb : std_logic;
     signal output_10 : std_logic;
     signal output_5 : std_logic;
+    signal output_2 : std_Logic;
 
 
 begin  -- inicio do corpo da arquitetura
 
-    -- instância de divisor_clock com nome dut, pode haver 
+-- entity    work       divisor_clock
+--   │         │              │
+--   │         │              └─ entidade
+--   │         └──────────────── biblioteca
+--   └────────────────────────── estou referenciando uma entidade
+
+    -- instancia de divisor_clock com nome dut, pode haver 
     -- quantas mais do que uma
-    dut_5: entity work.divisor_clock
+    dut_5:entity work.divisor_clock
         generic map(
             MAX => 5
         )
@@ -45,6 +52,16 @@ begin  -- inicio do corpo da arquitetura
             clk    => clk_tb,
             ena    => ena_tb,
             output => output_10
+        );
+    
+    dut_2:entity work.divisor_clock
+        generic map(
+            MAX => 2
+        )
+        port map(
+            clk    => clk_tb,
+            ena    => ena_tb,
+            output => output_2
         );
 
 

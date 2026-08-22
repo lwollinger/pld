@@ -30,10 +30,12 @@ add wave -label clk -radix binary  /ena_tb
 # Sem labels
 add wave -radix binary  /output_5
 add wave -radix binary  /output_10
+add wave -radix binary  /output_2
 
 #Como mostrar sinais internos do processo
 add wave -radix dec /dut_5/p0/count
 add wave -radix dec /dut_10/p0/count
+add wave -radix dec /dut_2/p0/count
 
 
 #Simula até um 500ns
