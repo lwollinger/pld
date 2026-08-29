@@ -16,18 +16,16 @@ use ieee.std_logic_1164.all;
 use ieee.numeric_std.all;
 
 
--- =========================================================
 -- MUX utilizando WITH SELECT
--- =========================================================
 
 entity mux_with_select is
     generic(
         constant N: integer := 4      
     );
 
-    port(
+    port( 
         signal mux_in_a, mux_in_b : in unsigned(N-1 downto 0);
-        signal mux_sel : in std_logic_vector(0 downto 0);
+        signal mux_sel : in std_logic;
         signal mux_out : out unsigned(N-1 downto 0)
     );
 end entity mux_with_select;
@@ -37,15 +35,13 @@ architecture RTL of mux_with_select is
 begin
     with mux_sel select
     -- Como meu mux_sel é um std_logic_vector, deve-se usar "" para comparar o valor com vetor.
-        mux_out <= mux_in_a when "0",
+        mux_out <= mux_in_a when '0',
                    mux_in_b when others;
 end architecture RTL;
 
 
 
--- =========================================================
 -- MUX utilizando WHEN ELSE
--- =========================================================
 
 -- Porque que tem que botar isso aqui novamento pra conseguir fazer funcionar?????
 library ieee;
@@ -59,7 +55,7 @@ entity mux_when_else is
 
     port(
         signal mux_in_a, mux_in_b : in unsigned(N-1 downto 0);
-        signal mux_sel : in std_logic_vector(0 downto 0);
+        signal mux_sel : in std_logic;
         signal mux_out : out unsigned(N-1 downto 0)
     );
 end entity mux_when_else ;
@@ -68,7 +64,7 @@ architecture RTL of mux_when_else  is
 
 begin
     -- Como meu mux_sel é um std_logic_vector, deve-se usar "" para comparar o valor com vetor.
-    mux_out <= mux_in_a when mux_sel = "0" else
+    mux_out <= mux_in_a when mux_sel = '0' else
                mux_in_b;
     
 end architecture RTL;

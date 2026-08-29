@@ -15,15 +15,14 @@ architecture RTL of tb_multiplier is
     begin
 
     multiplier_instance : entity work.multiplier
-
-    generic map(
-        data_length  => data_length_tb
-    )
-    port map(
-        dataa   => dataa_tb,
-        datab   => datab_tb,
-        product => product_tb
-    );
+        generic map(
+            data_length  => data_length_tb
+        )
+        port map(
+            dataa   => dataa_tb,
+            datab   => datab_tb,
+            product => product_tb
+        );
 
     multiplier_p0 : process is
     begin

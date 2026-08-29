@@ -26,6 +26,7 @@ view wave
 # Com labels
 add wave -label mux_in_a -radix uns  /mux_in_a_tb
 add wave -label mux_in_b -radix uns  /mux_in_b_tb
+add wave -label mux_sel /mux_sel_tb
 add wave -label mux_out -radix uns  /mux_out_with_select_tb
 add wave -label mux_out -radix uns  /mux_out_when_else_tb
 

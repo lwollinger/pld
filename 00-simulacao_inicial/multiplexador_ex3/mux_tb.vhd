@@ -11,7 +11,7 @@ architecture RTL of mux_tb is
 
     -- Entradas compartilhadas pelos dois MUX
     signal mux_in_a_tb, mux_in_b_tb : unsigned(N_tb-1 downto 0);
-    signal mux_sel_tb : std_logic_vector(0 downto 0);
+    signal mux_sel_tb : std_logic;
 
     -- Saídas individuais de cada MUX
     signal mux_out_with_select_tb : unsigned(N_tb-1 downto 0);
@@ -49,8 +49,8 @@ begin
 
 
     -- Valores fixos nas entradas (são compartilhadas entre MUXes)
-    mux_in_a_tb <= to_unsigned(2, mux_in_a_tb'length);
-    mux_in_b_tb <= to_unsigned(4, mux_in_b_tb'length);
+    mux_in_a_tb <= to_unsigned(2, mux_in_a_tb'length),  to_unsigned(9, mux_in_a_tb'length) after 20 ns;
+    mux_in_b_tb <= to_unsigned(4, mux_in_b_tb'length),  to_unsigned(3, mux_in_a_tb'length) after 14 ns;
 
 
     -- Processo de teste
@@ -59,16 +59,16 @@ begin
     begin
 
         -- Deve selecionar mux_in_b
-        mux_sel_tb <= "1";
+        mux_sel_tb <= '1';
 
         wait for 10 ns;
 
         -- Deve selecionar mux_in_a
-        mux_sel_tb <= "0";
+        mux_sel_tb <= '0';
         wait for 10 ns;
 
         -- Deve selecionar mux_in_b
-        mux_sel_tb <= "X";
+        mux_sel_tb <= 'X';
 
         wait for 10 ns;
 
