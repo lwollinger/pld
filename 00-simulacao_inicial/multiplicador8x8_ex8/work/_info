@@ -1,0 +1,471 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/lucas/OneDrive/Documentos/GitHub/pld/00-simulacao_inicial/multiplicador8x8_ex8
+Eadder
+Z1 w1788916689
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 180
+R0
+Z5 8adder.vhd
+Z6 Fadder.vhd
+l0
+L17 1
+V7i4KXaieWK:IXePz;6`g52
+!s100 :_=kXaP9:a5DZaNaXd]EJ3
+Z7 OV;C;2020.1;71
+32
+Z8 !s110 1789339605
+!i10b 1
+Z9 !s108 1789339605.000000
+Z10 !s90 -reportprogress|300|adder.vhd|
+Z11 !s107 adder.vhd|
+!i113 1
+Z12 tExplicit 1 CvgOpt 0
+Artl
+R2
+R3
+R4
+Z13 DEx4 work 5 adder 0 22 7i4KXaieWK:IXePz;6`g52
+!i122 180
+l33
+L31 5
+VR2gS>L[99knnfc6]L?3M?0
+!s100 8noH[n3N_JikWY@NBY]Hz1
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+Ecounter
+Z14 w1788912537
+R2
+R3
+R4
+!i122 177
+R0
+Z15 8counter.vhd
+Z16 Fcounter.vhd
+l0
+Z17 L14 1
+Vd15zcHX>PIBYzX[QD@FVB3
+!s100 5oAfFO2ZUM4=HGEA^lo>`0
+R7
+32
+R8
+!i10b 1
+R9
+Z18 !s90 -reportprogress|300|counter.vhd|
+Z19 !s107 counter.vhd|
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+Z20 DEx4 work 7 counter 0 22 d15zcHX>PIBYzX[QD@FVB3
+!i122 177
+l27
+L25 14
+VQYN@d^kaG2Qc8ael8_QY>2
+!s100 4k4cAbYGDjfDmkOl8e_En0
+R7
+32
+R8
+!i10b 1
+R9
+R18
+R19
+!i113 1
+R12
+Emul_8x8
+Z21 w1789337323
+R2
+R3
+R4
+!i122 184
+R0
+Z22 8mul_8x8.vhd
+Z23 Fmul_8x8.vhd
+l0
+L10 1
+VQ>;zdGFMW0dS4E84ADE:=0
+!s100 Tb_UCme:CDk9G:87dSo<I1
+R7
+32
+Z24 !s110 1789339606
+!i10b 1
+Z25 !s108 1789339606.000000
+Z26 !s90 -reportprogress|300|mul_8x8.vhd|
+Z27 !s107 mul_8x8.vhd|
+!i113 1
+R12
+Artl
+Z28 DEx4 work 21 seven_segment_control 0 22 @53PeofRI9T_f=ZJoF`BE1
+Z29 DEx4 work 10 multiplier 0 22 ELk?CoM8:Bh8TO@eCXadD1
+Z30 DEx4 work 11 registrador 0 22 zlFN5oL`V18PYG@H[^?cZ2
+R13
+Z31 DEx4 work 7 shifter 0 22 @iLeNiBCT`Y=OHO^SHS200
+Z32 DEx4 work 12 mult_control 0 22 M0]G7Z4IPBPAJFFf_jb2N1
+R20
+Z33 DEx4 work 13 mux_when_else 0 22 2JPd2>oQYFJI^iE]gYbE`3
+R2
+R3
+R4
+Z34 DEx4 work 7 mul_8x8 0 22 Q>;zdGFMW0dS4E84ADE:=0
+!i122 184
+l59
+L26 136
+VTJSB9;Y0ia8ZhdCB[kg0V3
+!s100 :oRUPTnVhd_C]KCOCLCQL1
+R7
+32
+R24
+!i10b 1
+R25
+R26
+R27
+!i113 1
+R12
+Emult_control
+Z35 w1789328587
+R2
+R3
+R4
+!i122 178
+R0
+Z36 8mult_control.vhd
+Z37 Fmult_control.vhd
+l0
+L5 1
+VM0]G7Z4IPBPAJFFf_jb2N1
+!s100 VWYB;9E:8HzA4zXa]d^m@0
+R7
+32
+R8
+!i10b 1
+R9
+Z38 !s90 -reportprogress|300|mult_control.vhd|
+Z39 !s107 mult_control.vhd|
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+R32
+!i122 178
+l25
+L20 165
+VR[G^TLWmPNhjQJ0BnelgE2
+!s100 >SbYdfg<Th7A]j118ZLMZ0
+R7
+32
+R8
+!i10b 1
+R9
+R38
+R39
+!i113 1
+R12
+Emultiplier
+Z40 w1787430090
+R2
+R3
+R4
+!i122 182
+R0
+Z41 8multiplier.vhd
+Z42 Fmultiplier.vhd
+l0
+L8 1
+VELk?CoM8:Bh8TO@eCXadD1
+!s100 L5N[WDGFZ>c2=MRBS90_L2
+R7
+32
+R24
+!i10b 1
+R9
+Z43 !s90 -reportprogress|300|multiplier.vhd|
+Z44 !s107 multiplier.vhd|
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+R29
+!i122 182
+l22
+L20 5
+VPTH>RPEh?zFDP:>kgD9650
+!s100 QPO5V^EafD:06Qiz=>N2Q3
+R7
+32
+R24
+!i10b 1
+R9
+R43
+R44
+!i113 1
+R12
+Emux_when_else
+Z45 w1787705880
+R2
+R3
+R4
+!i122 176
+R0
+Z46 8mux.vhd
+Z47 Fmux.vhd
+l0
+L51 1
+V2JPd2>oQYFJI^iE]gYbE`3
+!s100 aJHhCXUG>z?bN1f3h;6nY0
+R7
+32
+R8
+!i10b 1
+R9
+Z48 !s90 -reportprogress|300|mux.vhd|
+Z49 !s107 mux.vhd|
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+R33
+!i122 176
+l65
+L63 8
+VC]VRI:ANQ8STkO7gfQPPn1
+!s100 CiLZBIcRea`AKF3FIGE8O3
+R7
+32
+R8
+!i10b 1
+R9
+R48
+R49
+!i113 1
+R12
+Emux_with_select
+R45
+R2
+R3
+R4
+!i122 176
+R0
+R46
+R47
+l0
+L21 1
+V:7k95S3h63l9_hQind3h83
+!s100 XT4MeG>jk67A35>mVdI@P3
+R7
+32
+R8
+!i10b 1
+R9
+R48
+R49
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+DEx4 work 15 mux_with_select 0 22 :7k95S3h63l9_hQind3h83
+!i122 176
+l35
+L33 8
+V3R[kJ3ah92IQj?6?cQ>S;3
+!s100 DMEW5b35VEoG4E2fCd?]Y2
+R7
+32
+R8
+!i10b 1
+R9
+R48
+R49
+!i113 1
+R12
+Eregistrador
+Z50 w1788311319
+R2
+R3
+R4
+!i122 181
+R0
+Z51 8register.vhd
+Z52 Fregister.vhd
+l0
+R17
+VzlFN5oL`V18PYG@H[^?cZ2
+!s100 YiRi1:jaSQ13FcBXhR5nn2
+R7
+32
+R8
+!i10b 1
+R9
+Z53 !s90 -reportprogress|300|register.vhd|
+Z54 !s107 register.vhd|
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+R30
+!i122 181
+l27
+L25 15
+V]I2<mPIi803hnk91C1ILl2
+!s100 hkXAK13191oH_GzdJQZFm0
+R7
+32
+R8
+!i10b 1
+R9
+R53
+R54
+!i113 1
+R12
+Eseven_segment_control
+Z55 w1788043664
+R2
+R3
+R4
+!i122 183
+R0
+Z56 8seven_segment_control.vhd
+Z57 Fseven_segment_control.vhd
+l0
+L13 1
+V@53PeofRI9T_f=ZJoF`BE1
+!s100 ;M_QIfCgCFZh4kCehZO191
+R7
+32
+R24
+!i10b 1
+R25
+Z58 !s90 -reportprogress|300|seven_segment_control.vhd|
+Z59 !s107 seven_segment_control.vhd|
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+R28
+!i122 183
+l22
+L20 26
+V]cSidmI8z3c46WV2BHG^Y2
+!s100 9MRWdVKG25nX1DQRoZj@:1
+R7
+32
+R24
+!i10b 1
+R25
+R58
+R59
+!i113 1
+R12
+Eshifter
+Z60 w1787877311
+R2
+R3
+R4
+!i122 179
+R0
+Z61 8shifter.vhd
+Z62 Fshifter.vhd
+l0
+R17
+V@iLeNiBCT`Y=OHO^SHS200
+!s100 G@?I;n3eoHF7[ja2[UWCE1
+R7
+32
+R8
+!i10b 1
+R9
+Z63 !s90 -reportprogress|300|shifter.vhd|
+Z64 !s107 shifter.vhd|
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+R31
+!i122 179
+l27
+L25 22
+V?8ng6cEIhU0k45`RD[mIh3
+!s100 SmF1ZaX63k=ThSDW0Y?c71
+R7
+32
+R8
+!i10b 1
+R9
+R63
+R64
+!i113 1
+R12
+Etb_mul_8x8
+Z65 w1789339601
+R2
+R3
+R4
+!i122 185
+R0
+Z66 8tb_mul_8x8.vhd
+Z67 Ftb_mul_8x8.vhd
+l0
+L5 1
+VWoQe`BYefo3@@EU8>OcH11
+!s100 fh1B>kK;`kE5D>j0P1?A:3
+R7
+32
+R24
+!i10b 1
+R25
+Z68 !s90 -reportprogress|300|tb_mul_8x8.vhd|
+Z69 !s107 tb_mul_8x8.vhd|
+!i113 1
+R12
+Artl
+R34
+R2
+R3
+R4
+Z70 DEx4 work 10 tb_mul_8x8 0 22 WoQe`BYefo3@@EU8>OcH11
+!i122 185
+l18
+Z71 L8 67
+V0^0C9hl8Q>>U=bYPj^5=D0
+!s100 lXH]V@U;53`:DQ1I3j^?03
+R7
+32
+R24
+!i10b 1
+R25
+R68
+R69
+!i113 1
+R12

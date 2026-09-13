@@ -62,6 +62,5 @@ begin
 
     end process p0_seven_segment;
     
-    
 
 end architecture RTL;
