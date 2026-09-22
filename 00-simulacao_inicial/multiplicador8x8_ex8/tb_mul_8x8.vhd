@@ -65,6 +65,20 @@ begin
         -- Espera a multiplicação terminar
         wait until done_flag_tb = '1';
 
+        wait for 5 ns;
+
+        dataa_tb <= to_unsigned(10, dataa_tb'length);
+        datab_tb <= to_unsigned(8, datab_tb'length);
+
+        wait for 5 ns;
+
+        start_tb <= '1';
+        wait for 4 ns;
+        start_tb <= '0';
+
+        -- Espera a multiplicação terminar
+        wait until done_flag_tb = '1';
+
         wait for 10 ns;
 
         wait;

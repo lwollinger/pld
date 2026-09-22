@@ -1,0 +1,94 @@
+m255
+K4
+z2
+!s11e MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/Users/lucas/OneDrive/Documentos/GitHub/pld/02-teste_provas
+Etb_ula
+Z1 w1789870208
+Z2 DPx4 ieee 11 numeric_std 0 22 aU^R8eGcicLcUFIaBQSL>3
+Z3 DPx3 std 6 textio 0 22 zE1`LPoLg^DX3Oz^4Fj1K3
+Z4 DPx4 ieee 14 std_logic_1164 0 22 cVAk:aDinOX8^VGI1ekP<3
+!i122 8
+R0
+Z5 8tb_ULA.vhd
+Z6 Ftb_ULA.vhd
+l0
+L5 1
+V`Gb3j`Jb;KZFA^VAHM^6^0
+!s100 E><lNaF>oFjUlO4I1kb_k3
+Z7 OV;C;2020.1;71
+32
+Z8 !s110 1789870267
+!i10b 1
+Z9 !s108 1789870267.000000
+Z10 !s90 -reportprogress|300|ULA.vhd|tb_ULA.vhd|
+Z11 !s107 tb_ULA.vhd|ULA.vhd|
+!i113 1
+Z12 tExplicit 1 CvgOpt 0
+Artl
+Z13 DEx4 work 3 ula 0 22 ecGRm`BmWO@S[RfL=DF[:2
+R2
+R3
+R4
+Z14 DEx4 work 6 tb_ula 0 22 `Gb3j`Jb;KZFA^VAHM^6^0
+!i122 8
+l21
+Z15 L8 86
+Z16 VOkDN@a=m0=aZ76Ba@A5SC3
+Z17 !s100 kP>XV?iMAEicWFGmYe3Nf0
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+Eula
+Z18 w1789870253
+R2
+R3
+R4
+!i122 8
+R0
+Z19 8ULA.vhd
+Z20 FULA.vhd
+l0
+L10 1
+VecGRm`BmWO@S[RfL=DF[:2
+!s100 QEzT>8];5hlQ^9_jnOPS^3
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12
+Artl
+R2
+R3
+R4
+R13
+!i122 8
+l27
+Z21 L25 40
+VUCazkB1@>nCFk3Bg``^N?2
+!s100 Qc4cVcBB`VR?Ah?RL92oN1
+R7
+32
+R8
+!i10b 1
+R9
+R10
+R11
+!i113 1
+R12

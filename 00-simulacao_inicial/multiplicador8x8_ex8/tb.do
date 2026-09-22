@@ -42,12 +42,13 @@ add wave -label start -radix binary /start_tb
 add wave -label done_flag -radix binary /done_flag_tb
 # add wave -label segmentos /data_seg_tb
 add wave -label output_8x8 -radix uns /product8x8_out_tb
+add wave -label state /mul_8x8_inst/mult_control/state
 
 add wave -radix binary /mul_8x8_inst/count
 add wave -radix binary /mul_8x8_inst/state_out
 
 # Simula até um 30ns
-run 50ns
+run 70ns
 
 wave zoomfull
 write wave wave.ps
